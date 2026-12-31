@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "Author": "Mizfitt",
+    "Name": "No More Lala",
+    "InternalName": "NoMoreLala",
+    "AssemblyVersion": "1.5.2.0",
+    "Punchline": "Use your own MCDF for nearby Lalafell players and NPCs.",
+    "Description": "Open /nomorelala and import a trusted MCDF. Requires Penumbra, Glamourer and Customize+. No appearance files included. Local display only. Excludes your character.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "Tags": [
+      "Lalafell",
+      "Mizfitt",
+      "Appearance",
+      "Glamourer",
+      "Penumbra",
+      "MCDF"
+    ],
+    "RepoUrl": "https://github.com/teknohe/Mizfitts-Plugins",
+    "DownloadLinkInstall": "https://github.com/teknohe/Mizfitts-Plugins/releases/download/NoMoreLala-v1.5.2.0/NoMoreLala.zip",
+    "DownloadLinkUpdate": "https://github.com/teknohe/Mizfitts-Plugins/releases/download/NoMoreLala-v1.5.2.0/NoMoreLala.zip",
+    "LastUpdate": 1798724679,
+    "IsHide": false,
+    "IsTestingExclusive": false
+  }
+]
